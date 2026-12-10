@@ -1,0 +1,17 @@
+[
+  {
+    "numero": 1,
+    "nombre": "Causa con Langostinos",
+    "precio": "18.50"
+  },
+  {
+    "numero": 2,
+    "nombre": "Arroz con Pollo",
+    "precio": "14.00"
+  },
+  {
+    "numero": 3,
+    "nombre": "Seco de Res",
+    "precio": "16.50"
+  }
+]

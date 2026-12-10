@@ -1,0 +1,566 @@
+[
+  {
+    "codigo": "PED-001",
+    "cliente": "Carlos Mendoza",
+    "plato": {
+      "numero": 2,
+      "nombre": "Arroz con Pollo",
+      "precio": "14.00"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T11:37:00",
+    "fecha_entrega": "2026-12-05T12:02:00"
+  },
+  {
+    "codigo": "PED-002",
+    "cliente": "Lucía Quispe",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T11:48:00",
+    "fecha_entrega": "2026-12-05T12:08:00"
+  },
+  {
+    "codigo": "PED-003",
+    "cliente": "Jorge Huamán",
+    "plato": {
+      "numero": 2,
+      "nombre": "Arroz con Pollo",
+      "precio": "14.00"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T11:52:00",
+    "fecha_entrega": "2026-12-05T12:16:00"
+  },
+  {
+    "codigo": "PED-004",
+    "cliente": "Ana Torres",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T12:03:00",
+    "fecha_entrega": "2026-12-05T12:27:00"
+  },
+  {
+    "codigo": "PED-005",
+    "cliente": "Luis Paredes",
+    "plato": {
+      "numero": 2,
+      "nombre": "Arroz con Pollo",
+      "precio": "14.00"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T12:12:00",
+    "fecha_entrega": "2026-12-05T12:37:00"
+  },
+  {
+    "codigo": "PED-006",
+    "cliente": "María Rojas",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T12:15:00",
+    "fecha_entrega": "2026-12-05T12:38:00"
+  },
+  {
+    "codigo": "PED-007",
+    "cliente": "Diego Flores",
+    "plato": {
+      "numero": 2,
+      "nombre": "Arroz con Pollo",
+      "precio": "14.00"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T12:20:00",
+    "fecha_entrega": "2026-12-05T12:44:00"
+  },
+  {
+    "codigo": "PED-008",
+    "cliente": "Valeria Castro",
+    "plato": {
+      "numero": 3,
+      "nombre": "Seco de Res",
+      "precio": "16.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T12:24:00",
+    "fecha_entrega": "2026-12-05T12:54:00"
+  },
+  {
+    "codigo": "PED-009",
+    "cliente": "Pedro Salazar",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T12:36:00",
+    "fecha_entrega": "2026-12-05T13:02:00"
+  },
+  {
+    "codigo": "PED-010",
+    "cliente": "Camila Vargas",
+    "plato": {
+      "numero": 3,
+      "nombre": "Seco de Res",
+      "precio": "16.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T12:47:00",
+    "fecha_entrega": "2026-12-05T13:08:00"
+  },
+  {
+    "codigo": "PED-011",
+    "cliente": "Andrés Ramos",
+    "plato": {
+      "numero": 3,
+      "nombre": "Seco de Res",
+      "precio": "16.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T12:58:00",
+    "fecha_entrega": "2026-12-05T13:25:00"
+  },
+  {
+    "codigo": "PED-012",
+    "cliente": "Sofía Chávez",
+    "plato": {
+      "numero": 3,
+      "nombre": "Seco de Res",
+      "precio": "16.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T13:06:00",
+    "fecha_entrega": "2026-12-05T13:42:00"
+  },
+  {
+    "codigo": "PED-013",
+    "cliente": "Miguel Espinoza",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T13:12:00",
+    "fecha_entrega": "2026-12-05T13:39:00"
+  },
+  {
+    "codigo": "PED-014",
+    "cliente": "Paula Cruz",
+    "plato": {
+      "numero": 3,
+      "nombre": "Seco de Res",
+      "precio": "16.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T13:16:00",
+    "fecha_entrega": "2026-12-05T13:46:00"
+  },
+  {
+    "codigo": "PED-015",
+    "cliente": "Fernando Silva",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T13:24:00",
+    "fecha_entrega": "2026-12-05T13:47:00"
+  },
+  {
+    "codigo": "PED-016",
+    "cliente": "Diana Navarro",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T13:31:00",
+    "fecha_entrega": "2026-12-05T14:09:00"
+  },
+  {
+    "codigo": "PED-017",
+    "cliente": "Ricardo León",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T13:42:00",
+    "fecha_entrega": "2026-12-05T14:07:00"
+  },
+  {
+    "codigo": "PED-018",
+    "cliente": "Natalia Reyes",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T13:53:00",
+    "fecha_entrega": "2026-12-05T14:18:00"
+  },
+  {
+    "codigo": "PED-019",
+    "cliente": "Javier Soto",
+    "plato": {
+      "numero": 2,
+      "nombre": "Arroz con Pollo",
+      "precio": "14.00"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T13:56:00",
+    "fecha_entrega": "2026-12-05T14:21:00"
+  },
+  {
+    "codigo": "PED-020",
+    "cliente": "Elena Morales",
+    "plato": {
+      "numero": 3,
+      "nombre": "Seco de Res",
+      "precio": "16.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T14:05:00",
+    "fecha_entrega": "2026-12-05T14:31:00"
+  },
+  {
+    "codigo": "PED-021",
+    "cliente": "Hugo Cabrera",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": false,
+    "fecha_registro": "2026-12-05T14:17:00",
+    "fecha_entrega": null
+  },
+  {
+    "codigo": "PED-022",
+    "cliente": "Daniela Ortiz",
+    "plato": {
+      "numero": 3,
+      "nombre": "Seco de Res",
+      "precio": "16.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T14:27:00",
+    "fecha_entrega": "2026-12-05T14:57:00"
+  },
+  {
+    "codigo": "PED-023",
+    "cliente": "Óscar Medina",
+    "plato": {
+      "numero": 3,
+      "nombre": "Seco de Res",
+      "precio": "16.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T14:32:00",
+    "fecha_entrega": "2026-12-05T14:58:00"
+  },
+  {
+    "codigo": "PED-024",
+    "cliente": "Gabriela Ruiz",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T14:43:00",
+    "fecha_entrega": "2026-12-05T15:09:00"
+  },
+  {
+    "codigo": "PED-025",
+    "cliente": "Raúl Guzmán",
+    "plato": {
+      "numero": 2,
+      "nombre": "Arroz con Pollo",
+      "precio": "14.00"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T14:55:00",
+    "fecha_entrega": "2026-12-05T15:25:00"
+  },
+  {
+    "codigo": "PED-026",
+    "cliente": "Patricia Romero",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": false,
+    "fecha_registro": "2026-12-05T15:00:00",
+    "fecha_entrega": null
+  },
+  {
+    "codigo": "PED-027",
+    "cliente": "Sebastián Peña",
+    "plato": {
+      "numero": 2,
+      "nombre": "Arroz con Pollo",
+      "precio": "14.00"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T15:03:00",
+    "fecha_entrega": "2026-12-05T15:24:00"
+  },
+  {
+    "codigo": "PED-028",
+    "cliente": "Claudia Herrera",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T15:12:00",
+    "fecha_entrega": "2026-12-05T15:49:00"
+  },
+  {
+    "codigo": "PED-029",
+    "cliente": "Martín Delgado",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T15:22:00",
+    "fecha_entrega": "2026-12-05T15:56:00"
+  },
+  {
+    "codigo": "PED-030",
+    "cliente": "Karina Aguilar",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T15:25:00",
+    "fecha_entrega": "2026-12-05T15:46:00"
+  },
+  {
+    "codigo": "PED-031",
+    "cliente": "Ernesto Carrillo",
+    "plato": {
+      "numero": 2,
+      "nombre": "Arroz con Pollo",
+      "precio": "14.00"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T15:32:00",
+    "fecha_entrega": "2026-12-05T16:10:00"
+  },
+  {
+    "codigo": "PED-032",
+    "cliente": "Verónica Luna",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T15:37:00",
+    "fecha_entrega": "2026-12-05T16:09:00"
+  },
+  {
+    "codigo": "PED-033",
+    "cliente": "Rodrigo Benítez",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T15:44:00",
+    "fecha_entrega": "2026-12-05T16:18:00"
+  },
+  {
+    "codigo": "PED-034",
+    "cliente": "Fiorella Miranda",
+    "plato": {
+      "numero": 2,
+      "nombre": "Arroz con Pollo",
+      "precio": "14.00"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T15:48:00",
+    "fecha_entrega": "2026-12-05T16:26:00"
+  },
+  {
+    "codigo": "PED-035",
+    "cliente": "Alberto Campos",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T16:00:00",
+    "fecha_entrega": "2026-12-05T16:24:00"
+  },
+  {
+    "codigo": "PED-036",
+    "cliente": "Mónica Vera",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T16:11:00",
+    "fecha_entrega": "2026-12-05T16:45:00"
+  },
+  {
+    "codigo": "PED-037",
+    "cliente": "César Palomino",
+    "plato": {
+      "numero": 3,
+      "nombre": "Seco de Res",
+      "precio": "16.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T16:21:00",
+    "fecha_entrega": "2026-12-05T16:39:00"
+  },
+  {
+    "codigo": "PED-038",
+    "cliente": "Andrea Cárdenas",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": false,
+    "fecha_registro": "2026-12-05T16:28:00",
+    "fecha_entrega": null
+  },
+  {
+    "codigo": "PED-039",
+    "cliente": "Gustavo Montoya",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T16:40:00",
+    "fecha_entrega": "2026-12-05T17:00:00"
+  },
+  {
+    "codigo": "PED-040",
+    "cliente": "Ximena Acosta",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": false,
+    "fecha_registro": "2026-12-05T16:44:00",
+    "fecha_entrega": null
+  },
+  {
+    "codigo": "PED-041",
+    "cliente": "Renato Pacheco",
+    "plato": {
+      "numero": 3,
+      "nombre": "Seco de Res",
+      "precio": "16.50"
+    },
+    "entregado": false,
+    "fecha_registro": "2026-12-05T16:49:00",
+    "fecha_entrega": null
+  },
+  {
+    "codigo": "PED-042",
+    "cliente": "Silvia Domínguez",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": false,
+    "fecha_registro": "2026-12-05T17:00:00",
+    "fecha_entrega": null
+  },
+  {
+    "codigo": "PED-043",
+    "cliente": "Arturo Lozano",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": false,
+    "fecha_registro": "2026-12-05T17:12:00",
+    "fecha_entrega": null
+  },
+  {
+    "codigo": "PED-044",
+    "cliente": "Beatriz Rivas",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-05T17:23:00",
+    "fecha_entrega": "2026-12-05T17:47:00"
+  },
+  {
+    "codigo": "PED-045",
+    "cliente": "Álvaro Zúñiga",
+    "plato": {
+      "numero": 2,
+      "nombre": "Arroz con Pollo",
+      "precio": "14.00"
+    },
+    "entregado": false,
+    "fecha_registro": "2026-12-05T17:31:00",
+    "fecha_entrega": null
+  },
+  {
+    "codigo": "PED-046",
+    "cliente": "cesar",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-06T11:10:53",
+    "fecha_entrega": "2026-12-06T11:13:58"
+  },
+  {
+    "codigo": "PED-047",
+    "cliente": "CESAR  IRIGOYEN",
+    "plato": {
+      "numero": 1,
+      "nombre": "Causa con Langostinos",
+      "precio": "18.50"
+    },
+    "entregado": true,
+    "fecha_registro": "2026-12-06T11:29:40",
+    "fecha_entrega": "2026-12-06T11:30:43"
+  }
+]
